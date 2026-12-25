@@ -34,6 +34,7 @@ import { meta as gradeNumerada } from "@/library/grade-numerada/meta";
 import { meta as graficoComSeletor } from "@/library/grafico-com-seletor/meta";
 import { meta as graficoLinhas } from "@/library/grafico-linhas/meta";
 import { meta as heroComMidia } from "@/library/hero-com-midia/meta";
+import { meta as interruptor } from "@/library/interruptor/meta";
 import { meta as linhaDoTempoDeAtividades } from "@/library/linha-do-tempo-de-atividades/meta";
 import { meta as listaDeTarefas } from "@/library/lista-de-tarefas/meta";
 import { meta as listaEmFoco } from "@/library/lista-em-foco/meta";
@@ -113,6 +114,7 @@ export const registry: ComponentMeta[] = [
   graficoComSeletor,
   graficoLinhas,
   heroComMidia,
+  interruptor,
   linhaDoTempoDeAtividades,
   listaDeTarefas,
   listaEmFoco,
