@@ -15,6 +15,7 @@ import { meta as blocosDeTexto } from "@/library/blocos-de-texto/meta";
 import { meta as botao } from "@/library/botao/meta";
 import { meta as botaoFlutuante } from "@/library/botao-flutuante/meta";
 import { meta as cabecalho } from "@/library/cabecalho/meta";
+import { meta as caixaDeSelecao } from "@/library/caixa-de-selecao/meta";
 import { meta as campoDeEtiquetas } from "@/library/campo-de-etiquetas/meta";
 import { meta as campoDeFormulario } from "@/library/campo-de-formulario/meta";
 import { meta as campoDeMoeda } from "@/library/campo-de-moeda/meta";
@@ -94,6 +95,7 @@ export const registry: ComponentMeta[] = [
   botao,
   botaoFlutuante,
   cabecalho,
+  caixaDeSelecao,
   campoDeEtiquetas,
   campoDeFormulario,
   campoDeMoeda,
