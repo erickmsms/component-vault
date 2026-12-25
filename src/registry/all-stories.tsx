@@ -57,6 +57,7 @@ import seletorDeCor from "@/library/seletor-de-cor/stories";
 import seletorDePeriodo from "@/library/seletor-de-periodo/stories";
 import seletorMultiplo from "@/library/seletor-multiplo/stories";
 import seletorUnico from "@/library/seletor-unico/stories";
+import selo from "@/library/selo/stories";
 import superficie3d from "@/library/superficie-3d/stories";
 import tabelaDados from "@/library/tabela-dados/stories";
 import textoAceso from "@/library/texto-aceso/stories";
@@ -137,6 +138,7 @@ export const allStories: Record<string, StoriesModule> = {
   "seletor-de-periodo": seletorDePeriodo,
   "seletor-multiplo": seletorMultiplo,
   "seletor-unico": seletorUnico,
+  selo,
   "superficie-3d": superficie3d,
   "tabela-dados": tabelaDados,
   "texto-aceso": textoAceso,
