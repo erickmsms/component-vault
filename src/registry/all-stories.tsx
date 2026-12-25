@@ -34,6 +34,7 @@ import gradeNumerada from "@/library/grade-numerada/stories";
 import graficoComSeletor from "@/library/grafico-com-seletor/stories";
 import graficoLinhas from "@/library/grafico-linhas/stories";
 import heroComMidia from "@/library/hero-com-midia/stories";
+import interruptor from "@/library/interruptor/stories";
 import linhaDoTempoDeAtividades from "@/library/linha-do-tempo-de-atividades/stories";
 import listaDeTarefas from "@/library/lista-de-tarefas/stories";
 import listaEmFoco from "@/library/lista-em-foco/stories";
@@ -114,6 +115,7 @@ export const allStories: Record<string, StoriesModule> = {
   "grafico-com-seletor": graficoComSeletor,
   "grafico-linhas": graficoLinhas,
   "hero-com-midia": heroComMidia,
+  interruptor,
   "linha-do-tempo-de-atividades": linhaDoTempoDeAtividades,
   "lista-de-tarefas": listaDeTarefas,
   "lista-em-foco": listaEmFoco,
