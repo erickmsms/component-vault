@@ -15,6 +15,7 @@ import blocosDeTexto from "@/library/blocos-de-texto/stories";
 import botao from "@/library/botao/stories";
 import botaoFlutuante from "@/library/botao-flutuante/stories";
 import cabecalho from "@/library/cabecalho/stories";
+import caixaDeSelecao from "@/library/caixa-de-selecao/stories";
 import campoDeEtiquetas from "@/library/campo-de-etiquetas/stories";
 import campoDeFormulario from "@/library/campo-de-formulario/stories";
 import campoDeMoeda from "@/library/campo-de-moeda/stories";
@@ -95,6 +96,7 @@ export const allStories: Record<string, StoriesModule> = {
   botao,
   "botao-flutuante": botaoFlutuante,
   cabecalho,
+  "caixa-de-selecao": caixaDeSelecao,
   "campo-de-etiquetas": campoDeEtiquetas,
   "campo-de-formulario": campoDeFormulario,
   "campo-de-moeda": campoDeMoeda,
